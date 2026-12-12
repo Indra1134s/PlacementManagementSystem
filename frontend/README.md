@@ -23,16 +23,4 @@ The seven supplied CSV files in `public/data` are the initial source of student,
 
 Any password value works in this frontend-only demo. Choose the role first. The student quick-access card uses a student email from the CSV; placement officer and coordinator use the demo emails above.
 
-Students see only opportunities that pass the automatic branch, CGPA, and backlog checks. They confirm their seat number and phone number in the apply form. The placement officer can then verify the submitted details, shortlist the applicant, and update the result. After a selection, the demo allows another application only when the new package exceeds the selected package, since the supplied requirements do not define the package threshold.
-
-## Requirement coverage
-
-| Project requirement | Frontend area |
-| --- | --- |
-| Student login, profile, company information, eligibility, branch/package search, registration, officer shortlisting, application submission and duplicate prevention | Student dashboard, profile, and Companies & Opportunities |
-| Application status, selection result, package rule, registration/deadline alerts | My Applications & Results and Notifications |
-| Company records, placement opportunities, criteria, eligibility review, registration verification, shortlisting and status updates | Placement Officer workspace |
-| Publish placement notices to students | Placement Officer → Notices |
-| Student-wise placement history, search, overall and batch-year statistics | Placement Coordinator → Placement Records and Placement Overview |
-
-Interview scheduling, candidate routing, recruiter access, system administration, public recruitment, payments, and AI selection remain outside the approved S0 project scope.
+Students see opportunities that pass the branch, CGPA, and backlog checks, and can confirm their seat number and phone number in the application form. The placement officer can verify submitted details, shortlist applicants, and update selection results.
